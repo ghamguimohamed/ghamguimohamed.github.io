@@ -48,7 +48,9 @@ nav button:hover{background:#fff;color:#183872}
 <header class="hero band" id="top"><div class="wrap">
   <nav aria-label="Navigation">
     <a href="#projets" data-en="Projects">Projets</a>
-    <a href="#rapports" data-en="Missions and reports">Missions et rapports</a>
+    <a href="#missions">Missions</a>
+    <a href="#sites" data-en="Websites">Sites web</a>
+    <a href="#rapports" data-en="Reports">Rapports</a>
     <a href="#leadership">Leadership</a>
     <a href="#contact">Contact</a>
     <button id="lang" type="button" aria-label="Switch to English">English</button>
@@ -175,8 +177,8 @@ nav button:hover{background:#fff;color:#183872}
 .pic{background:#fff;border:1px solid var(--line);border-radius:4px;height:200px;display:grid;place-items:center;padding:14px;margin-bottom:18px}
 .pic img{max-height:170px;width:auto;object-fit:contain}
 </style>
-<section class="band alt" id="rapports"><div class="wrap">
-  <h2 data-en="Missions and reports">Missions et rapports</h2>
+<section class="band alt" id="missions"><div class="wrap">
+  <h2 data-en="Missions and studies">Missions et études</h2>
   <p class="lead" data-en="Work where the deliverable is an analysis and a recommendation.">Les travaux dont le livrable est une analyse et une recommandation.</p>
   <div class="rp">
     <article>
@@ -201,6 +203,55 @@ nav button:hover{background:#fff;color:#183872}
       <p class="ctx" data-en="KartPilot test report, November 2026">Rapport d'essais KartPilot, novembre 2026</p>
       <p data-en="Camera calibrated to 0.49 pixel over 52 photos. The LiDARs turned out not to be the expected model, so a new driver was written. The tests also exposed a fusion fault that simulation had hidden, since fixed.">Caméra calibrée à 0,49 pixel sur 52 photos. Les LiDAR n'étaient pas le modèle annoncé, il a fallu un nouveau pilote. Les essais ont aussi révélé un défaut de fusion que la simulation cachait, corrigé depuis.</p>
     </article>
+  </div>
+</div></section>
+
+<style>
+.sw{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(24px,4vw,56px);margin-top:34px}
+@media(max-width:720px){.sw{grid-template-columns:minmax(0,1fr)}}
+.sw .im img{width:100%;aspect-ratio:738/398;object-fit:cover;object-position:bottom}
+.sw h3{font-size:25px;margin-top:18px}.sw p{margin-top:10px}.sw .st{font-size:15.5px;color:var(--mute)}
+</style>
+<section class="band" id="sites"><div class="wrap">
+  <h2 data-en="Websites and web apps">Sites et applications web</h2>
+  <div class="sw">
+    <article>
+      <div class="im"><img src="img/esg.jpg" width="1201" height="645" alt="Page d'accueil du site des Engineers Sport Games"></div>
+      <h3>Engineers Sport Games</h3>
+      <p class="ctx" data-en="Official platform of the 8th edition, 2026, online">Plateforme officielle de la 8e édition, 2026, en ligne</p>
+      <p data-en="More than a showcase: a public site, a space for the organising board and one for each school. Rosters, match schedule and rankings, QR-code tickets, PDF invoices, and an installable app. Each school only sees its own data.">Plus qu'une vitrine : un site public, un espace pour le bureau et un pour chaque école. Listes de joueurs, calendrier et classements, tickets QR, factures PDF, et une application installable. Chaque école ne voit que ses données.</p>
+      <p class="st">Next.js, TypeScript, Supabase, Tailwind, PWA</p>
+      <a class="lk" href="https://engineerssportgames.vercel.app" data-en="Visit the site">Visiter le site</a>
+    </article>
+    <article>
+      <div class="im"><img src="img/simulateur-bmtac.jpg" width="738" height="398" alt="Simulateur logistique : carte des routes entre Ben Guerir et Jebel Ali, scénarios enregistrés et segments"></div>
+      <h3 data-en="BMTA&amp;C logistics simulator">Simulateur logistique BMTA&amp;C</h3>
+      <p class="ctx" data-en="Built for the Gulf mission, 2026">Construit pour la mission Golfe, 2026</p>
+      <p data-en="Pick a factory, a country and a quantity: the tool draws the routes on a map and compares them on cost, lead time, risk and customs complexity. Each leg can be edited with a real carrier quote, and the breakdown goes down to duties and packaging.">On choisit une usine, un pays et une quantité : l'outil trace les routes sur une carte et les compare en coût, délai, risque et complexité douanière. Chaque segment accepte un vrai devis de transporteur, et le détail va jusqu'aux droits et à l'emballage.</p>
+      <p class="st">Next.js, TypeScript, Leaflet, OpenStreetMap, OSRM</p>
+      <p class="st" data-en="Code kept private for the client, demo on request.">Code gardé privé pour le client, démonstration sur demande.</p>
+    </article>
+  </div>
+</div></section>
+
+<style>
+.rl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:26px 22px;margin-top:34px}
+@media(max-width:1000px){.rl{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.rl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rl a{text-decoration:none;display:block}.rl img{width:100%;aspect-ratio:1/1.414;object-fit:cover;object-position:top;background:#fff;border:1px solid var(--line);border-radius:3px}
+.rl b{display:block;margin-top:12px;color:var(--head);font:500 19px/1.2 Oswald,sans-serif}.rl span{display:block;font-size:15px;color:var(--mute);margin-top:4px}
+.rl a:hover b{text-decoration:underline;text-underline-offset:4px}
+</style>
+<section class="band alt" id="rapports"><div class="wrap">
+  <h2 data-en="Reports">Rapports</h2>
+  <p class="lead" data-en="The full documents behind the projects, in French, as PDF.">Les documents complets derrière les projets, en PDF.</p>
+  <div class="rl">
+    <a href="https://ghamguimohamed.github.io/rapports/kartpilot-rapport-technique.pdf"><img src="img/couv-kartpilot-rapport-technique.jpg" width="340" height="481" alt=""><b data-en="KartPilot">KartPilot</b><span data-en="Technical report, 8 pages">Rapport technique, 8 pages</span></a>
+    <a href="https://ghamguimohamed.github.io/rapports/kartpilot-essais-camera-lidar.pdf"><img src="img/couv-kartpilot-essais-camera-lidar.jpg" width="340" height="481" alt=""><b data-en="Camera and LiDAR">Caméra et LiDAR</b><span data-en="KartPilot test report, 8 pages">Rapport d'essais KartPilot, 8 pages</span></a>
+    <a href="https://ghamguimohamed.github.io/rapports/safqa-fiche-projet.pdf"><img src="img/couv-safqa-fiche-projet.jpg" width="340" height="481" alt=""><b data-en="SAFQA">SAFQA</b><span data-en="Project brief, 3 pages">Fiche projet, 3 pages</span></a>
+    <a href="https://ghamguimohamed.github.io/rapports/maghreb-steel-rapport.pdf"><img src="img/couv-maghreb-steel-rapport.jpg" width="340" height="481" alt=""><b data-en="Maghreb Steel">Maghreb Steel</b><span data-en="Technical report, 23 pages">Rapport technique, 23 pages</span></a>
+    <a href="https://ghamguimohamed.github.io/rapports/ocp-hse-inspector-rapport.pdf"><img src="img/couv-ocp-hse-inspector-rapport.jpg" width="340" height="481" alt=""><b data-en="HSE Inspector, OCP">HSE Inspector, OCP</b><span data-en="Project report, 30 pages, public version">Rapport de projet, 30 pages, version publique</span></a>
+    <a href="https://ghamguimohamed.github.io/rapports/pyrolyse-dechets-electroniques-aspen.pdf"><img src="img/couv-pyrolyse-dechets-electroniques-aspen.jpg" width="340" height="481" alt=""><b data-en="E-waste pyrolysis">Déchets électroniques</b><span data-en="Simulation report, 22 pages">Rapport de simulation, 22 pages</span></a>
   </div>
 </div></section>
 
